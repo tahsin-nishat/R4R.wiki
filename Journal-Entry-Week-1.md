@@ -1,0 +1,3 @@
+# My first journal entry for DSF/R4R
+
+Text....

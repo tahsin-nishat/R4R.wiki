@@ -1,4 +1,4 @@
-# Summary
+# Summary (08.23.22-09.14.22)
 This two week's discussion was mainly about learning the concept of open science and reproducibility and their impact in different field of research. We have had the preliminary idea about open science, the skills we need to or want to learn in the upcoming weeks, the restrictions and protocols we need to be aware of (i.e. FAIR, CARE) and follow while publishing any of our data or while using any of the published data. I have started to think about the potential of open science, to change how we do our research or how we value others publications in any sector. In the following sections, I will try to summarize my learning this week and my thinking with respect to my research area.
 # What is Open Science and Reproducibility
 In general sense, we can define open science as some scientific research data/analysis method/results to be publicly accessible and transparent to all. However, to be more specific, "open science should achieve four goals: 

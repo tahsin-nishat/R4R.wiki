@@ -15,7 +15,7 @@ It seems too easy to have the idea of open science and reproducibility and to ma
 Open science is not just about the transparency it can bring about in the research community or making the analysis and results acceptable. The way I think about the prospects are as follows:
 * Learning the contemporary tools and skills needed and having the capability to validate the tools being used
 * Some research opportunity might be lost, however, open science brings about a lot more opportunities with excellent research ideas.
-* Since the research community can use the expertise of others, the growth in a particular can be huge.
+* Since the research community can use the expertise of others, the growth in a particular field can be huge.
 # Necessary Tools and Skills:
 The necessary tools may seem technical, however, it is also non-technical:
 * Programming knowledge (e.g. C++, Python, Matlab, R, RStudio etc.)

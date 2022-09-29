@@ -12,5 +12,5 @@ From the beginning of the program, I wanted to learn about how I can make my dat
 # Thoughts
 Since my graduation, I happened to work in several projects. However, I did not see any of them with project management plan. In one of my projects, when there is a deadline for any submission, I had to go out of my way to complete everything. In another project, I faced a situation where the goal of the project was not made clear among all the graduate students. Everyone had their own thoughts, directions which created a lot of confusions towards the end. When it was time for final report submission, the project PI stopped communicating with the other PIs. From my experience, I could relate, how having a well-defined governance and effective project management policies can make a project successful.
 
-#Reference
+# Reference
 [1] Sahneh, F., Balk, M. A., Kisley, M., Chan, C. K., Fox, M., Nord, B., ... & Merchant, N. (2021). Ten simple rules to cultivate transdisciplinary collaboration in data science. PLoS computational biology, 17(5), e1008879.

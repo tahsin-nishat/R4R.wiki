@@ -1,0 +1,29 @@
+# Summary
+1. goto the specific dir from the cmd (cd or cd.. is to navigate to different folder): mkdir "name of the folder"
+2. cd to be inside that dir. make a sample .txt file. Make a .git golder to track the changes (git init). Before or after this command you can list all your folder (dir or dir \ad note: ideally this command is ls or ls -a) > a .git file will be created
+3. git status
+4. git commit -m "message" (a specific message to see what the changes are you made to your files" > it tracks every changes you make.
+5. git log 
+# Troubleshooting
+
+When I was working with cloud shell, I got stuck with authentication for github.It was asking for password and when I was entering the pass it got denied. I was looking at different solutions that are provided online. I have found the following documentation useful for my understanding on different types of authentication methods (https://docs.github.com/en/authentication) 
+
+For me, I have solved my problem by creating and using SSH keys for my windows (from local cmd). To create SSH I have followed the below command:
+1. Make sure you are in the .ssh directory from cmd where you want to generate the ssh key (https://www.howtogeek.com/762863/how-to-generate-ssh-keys-in-windows-10-and-windows-11/)
+2. ssh-keygen > Generating public/private rsa key pair.
+              > Enter file in which to save the key (C:\Users\tahsi/.ssh/id_rsa): (you can press enter to use the default path or can set a new one)
+              > Enter passphrase (empty for no passphrase): (This is by far the most important part. While typing you cannot see the character but need to 
+                memorize or store the pass phrase)
+              > Finally, you have created an id_rsa type ssh key on your local machine! But I don't know why it cannot be added on github!
+or, 2. ssh-keygen -T id_ed25519 -C "user@email.edu" it will create an id_ed25519 type ssh key locally.
+
+3. Now you have to add the ssh key to your github account. Goto ssh key>add new key>enter the 20-char key
+4. From your computer, goto settings>apps>optional features>OpneSSH client installed
+5. Goto: services>OpenSSH authentication agent>properties>automatic(delayed) this setting enable the ssh key from the startup. Do not need to enter credentials each time you restart your PC (https://stackoverflow.com/questions/18683092/how-to-run-ssh-add-on-windows)
+6. from cmd: start-ssh-agent > the agent will find the ssh and add it. Need to enter the passphrase here. 
+
+Now you can easily push your local directly to your github account
+1. git remote add origin "https URL"
+2. git push origin master
+
+<img width="462" alt="image" src="https://user-images.githubusercontent.com/98502604/196008641-c44b3423-81b4-40cd-9c13-675930b28641.png">

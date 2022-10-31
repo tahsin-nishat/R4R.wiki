@@ -1,9 +1,14 @@
 # Summary
 1. goto the specific dir from the cmd (cd or cd.. is to navigate to different folder): mkdir "name of the folder"
-2. cd to be inside that dir. make a sample .txt file. Make a .git golder to track the changes (git init). Before or after this command you can list all your folder (dir or dir \ad note: ideally this command is ls or ls -a) > a .git file will be created
-3. git status
-4. git commit -m "message" (a specific message to see what the changes are you made to your files" > it tracks every changes you make.
-5. git log 
+2. cd to be inside that dir. make a sample .txt file. 
+3. Make a .git golder to track the changes (git init). Before or after this command you can list all your folder (dir or dir \ad note: ideally this command is ls or ls -a) > a .git file will be created
+4. git status (To check if the files are being tracked or not)
+5. git add . (to track and update the changes)
+6. git commit -m "message" (a specific message to see what the changes are you made to your files" > it tracks every changes you make.
+7. git add remote origin "https://githubfolder" (to sync with github repository. Before this you need to create a github repository)
+8. git push origin master (at this stage you need to use your ssh keys passphrase or other security pass)
+5. git log (summarize all changes until)
+
 # Troubleshooting
 
 When I was working with cloud shell, I got stuck with authentication for github.It was asking for password and when I was entering the pass it got denied. I was looking at different solutions that are provided online. I have found the following documentation useful for my understanding on different types of authentication methods (https://docs.github.com/en/authentication) 

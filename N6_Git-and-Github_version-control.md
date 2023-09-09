@@ -1,3 +1,17 @@
+# Installation
+1. Goto the official website of Git to download git [Click here](https://www.git-scm.com/). 
+
+# Launching commands for git and github in terminal
+1. Installation on windows comes with "Git Bash" terminal. 
+2. Can use "powershell" or cmd terminal from windows too.
+3. Can use "hyper.is" which works across all platforms.
+
+# Configuring git for the first time
+You need to configure your name, your email address and default branch to know who is doing the change
+1. `git config --global user.name "type your name w/ quote"`
+2. `git config --global user.email <type your email address w/o quote>`
+3. `git config --global init.default branch main`
+
 # Summary
 1. goto the specific dir from the cmd (cd or cd.. is to navigate to different folder): mkdir "name of the folder"
 2. cd to be inside that dir. make a sample .txt file. 
@@ -28,7 +42,15 @@ or, 2. ssh-keygen -T id_ed25519 -C "user@email.edu" it will create an id_ed25519
 6. from cmd: start-ssh-agent > the agent will find the ssh and add it. Need to enter the passphrase here. 
 
 Now you can easily push your local directly to your github account
-1. git remote add origin "https URL"
-2. git push origin master
+1. `git remote add origin "https URL"`
+2. `git push origin master`
 
 <img width="462" alt="image" src="https://user-images.githubusercontent.com/98502604/196008641-c44b3423-81b4-40cd-9c13-675930b28641.png">
+
+# Tips and shortcuts
+1. Not sure which command is for what? type the following command for help on git config `git config -h`. Or for details type `git help config`
+2. To clear windows type `clear` and press enter
+
+# References:
+1. Manual for Git [git manual](https://git-scm.com/docs)
+2. YouTube tutorial [link](https://www.youtube.com/watch?v=tRZGeaHPoaw)

@@ -16,6 +16,11 @@ You need to configure your name, your email address and default branch to know w
 1. To clone: `git clone https://github.com/user-name/repository.git`
 2. To pull first `git init or git init repo-name` and then `git pull https://github.com/user-name/repository.git`
 
+# Go to a specific directory in gitbash
+* option 1: Go to the project directory in your PC and open git bash there.
+* option 2: `$cd /c/Users/project`
+* option 3: `$cd "C:\\Users\project"`
+
 # Important git commands for versioning
 1. goto the specific dir from the cmd (cd or cd.. is to navigate to different folder): `mkdir "name of the folder"`
 2. cd to be inside that dir. make a sample .txt file. 

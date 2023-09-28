@@ -1,27 +1,27 @@
-# Installation
+## Installation
 1. Goto the official website of Git to download git [Click here](https://www.git-scm.com/). 
 
-# Launching commands for git and github in terminal
+## Launching commands for git and github in terminal
 1. Installation on windows comes with "Git Bash" terminal. 
 2. Can use "powershell" or cmd terminal from windows too.
 3. Can use "hyper.is" which works across all platforms.
 
-# Configuring git for the first time
+## Configuring git for the first time
 You need to configure your name, your email address and default branch to know who is doing the change
 1. `git config --global user.name "type your name w/ quote"`
 2. `git config --global user.email <type your email address w/o quote>`
 3. `git config --global init.default branch main`
 
-# Pulling from or cloning a github repository
+## Pulling from or cloning a github repository
 1. To clone: `git clone https://github.com/user-name/repository.git`
 2. To pull first `git init or git init repo-name` and then `git pull https://github.com/user-name/repository.git`
 
-# Go to a specific directory in gitbash
+## Go to a specific directory in gitbash
 * option 1: Go to the project directory in your PC and open git bash there.
 * option 2: `$cd /c/Users/project`
 * option 3: `$cd "C:\\Users\project"`
 
-# Important git commands for versioning
+## Important git commands for versioning
 1. goto the specific dir from the cmd (cd or cd.. is to navigate to different folder): `mkdir "name of the folder"`
 2. cd to be inside that dir. make a sample .txt file. 
 3. Make a .git folder to track the changes `git init`. Before or after this command you can list all your folder `dir` or `dir \ad` note: ideally this command is `ls` or `ls -a`. A `.git` file will be created
@@ -32,15 +32,15 @@ You need to configure your name, your email address and default branch to know w
 8. `git push origin master` (at this stage you need to use your ssh keys passphrase or other security pass for the first time). Be careful about the current branch you are working and the github branch you want to push.
 5. `git log` (summarize all changes until)
 
-# Troubleshooting
-## Problems with master and main!
+## Troubleshooting
+### Problems with master and main!
 1. To set the default branch as main do the git config command `git config --global init.default branch main` and run VScode afterwards (did not work for my case and faced a lot of issues!!!!)
 2. The second option was to set the current master branch as main and delete the master branch. Follow the steps
 * rename your local branch: `git branch -m master main`
 * change the tracked branch: `git fetch -p origin` and then `git branch -u origin/main main`
 * change the main local branch: `git remote set-head origin -a`
 * optionally, remove the master branch, local and remotely: `git branch -D master` and then `git push origin :master`
-## Problem with authentication!
+### Problem with authentication!
 
 When I was working with cloud shell, I got stuck with authentication for github.It was asking for password and when I was entering the pass it got denied. I was looking at different solutions that are provided online. I have found the following documentation useful for my understanding on different types of authentication methods (https://docs.github.com/en/authentication) 
 
@@ -64,10 +64,10 @@ Now you can easily push your local directly to your github account
 
 <img width="462" alt="image" src="https://user-images.githubusercontent.com/98502604/196008641-c44b3423-81b4-40cd-9c13-675930b28641.png">
 
-# Tips and shortcuts
+## Tips and shortcuts
 1. Not sure which command is for what? type the following command for help on git config `git config -h`. Or for details type `git help config`
 2. To clear windows type `clear` and press enter (In git bash). For cmd terminal type `cls` and press enter
 
-# References:
+## References:
 1. Manual for Git [git manual](https://git-scm.com/docs) 
 2. YouTube tutorial [link](https://www.youtube.com/watch?v=tRZGeaHPoaw)

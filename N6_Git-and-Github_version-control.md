@@ -31,6 +31,7 @@ You need to configure your name, your email address and default branch to know w
 7. `git remote add origin "https://githubfolder" `(to sync with github repository. Before this you need to create a github repository)
 8. `git push origin master` (at this stage you need to use your ssh keys passphrase or other security pass for the first time). Be careful about the current branch you are working and the github branch you want to push.
 5. `git log` (summarize all changes until)
+6. to revert last git commit `git revert <alphanumeric code from git log>`
 
 ## Troubleshooting
 ### Problems with master and main!
